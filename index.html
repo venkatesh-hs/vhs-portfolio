@@ -224,6 +224,35 @@
         <h2>Projects</h2>
         <div class="grid">
           <article class="card">
+            <h3>Local RAG with Qdrant</h3>
+            <p>
+              A local document question-answering system that recursively ingests
+              PDF, UTF-8 text, and Markdown files, creates overlapping chunks,
+              and embeds them with a local Sentence Transformers model. Qdrant
+              stores the vectors and performs cosine-similarity retrieval;
+              Ollama generates grounded answers from the top-k passages with
+              bracketed source citations.
+            </p>
+            <p>
+              PDF page numbers are retained for citations, re-ingesting a file
+              replaces its prior chunks, and the CLI can print retrieved
+              passages with similarity scores for retrieval tuning.
+            </p>
+            <p class="tags">
+              Python &middot; RAG &middot; Sentence Transformers &middot; Qdrant
+              &middot; Ollama &middot; Docker &middot; PDF &middot; CLI
+            </p>
+            <p class="links">
+              <a
+                href="https://github.com/venkatesh-hs/RAG-system"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </p>
+          </article>
+
+          <article class="card">
             <h3>Book Inventory (E-commerce)</h3>
             <p>
               An e-commerce platform for books. Users register, log in, browse
